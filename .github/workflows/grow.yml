@@ -1,0 +1,29 @@
+name: grow
+on:
+  schedule:
+    - cron: '7 15 * * *' # 한국·일본 시간으로 자정이 조금 지난 때
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: grow
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: node grow.mjs ${{ github.repository_owner }}
+        env:
+          TZ: Asia/Seoul
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add garden-data.js garden.svg
+          git diff --cached --quiet && exit
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "$(TZ=Asia/Seoul date +%F)"
+          git push
+      # 자동 커밋만으로는 홈페이지가 다시 만들어지지 않을 수 있어 직접 부탁한다. Pages를 켜기 전에는 실패해도 된다.
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true
+        env:
+          GH_TOKEN: ${{ github.token }}
