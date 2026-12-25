@@ -1,6 +1,6 @@
 globalThis.GARDEN = {
  "user": "QSHOVI",
- "today": "2026-12-25",
+ "today": "2026-12-26",
  "start": "2025-12-21",
  "counts": [
   0,
@@ -371,26 +371,10 @@ globalThis.GARDEN = {
   0,
   0,
   40,
-  141
+  141,
+  73
  ],
  "repos": [
-  {
-   "name": "gongbaek-policies",
-   "about": "시로봇 이용약관·개인정보처리방침 / シロボットの利用規約・プライバシーポリシー",
-   "url": "https://github.com/QSHOVI/gongbaek-policies",
-   "home": null,
-   "lang": null,
-   "color": null,
-   "stars": 0,
-   "days": {
-    "2026-12-24": 2,
-    "2026-12-23": 2,
-    "2026-12-11": 2,
-    "2026-12-04": 3,
-    "2026-12-01": 2,
-    "2026-11-30": 2
-   }
-  },
   {
    "name": "aram-mayhem-augments",
    "about": "증바람(칼바람 아수라장) 증강 도감 / ランダムミッド: メイヘム オーグメント図鑑",
@@ -400,7 +384,38 @@ globalThis.GARDEN = {
    "color": "#e34c26",
    "stars": 0,
    "days": {
+    "2026-12-25": 1,
     "2026-12-24": 3
+   }
+  },
+  {
+   "name": "gongbaek-policies",
+   "about": "시로봇 이용약관·개인정보처리방침 / シロボットの利用規約・プライバシーポリシー",
+   "url": "https://github.com/QSHOVI/gongbaek-policies",
+   "home": null,
+   "lang": null,
+   "color": null,
+   "stars": 0,
+   "days": {
+    "2026-12-25": 3,
+    "2026-12-24": 2,
+    "2026-12-23": 2,
+    "2026-12-11": 2,
+    "2026-12-04": 3,
+    "2026-12-01": 2,
+    "2026-11-30": 2
+   }
+  },
+  {
+   "name": "nemui-garden",
+   "about": "깃허브 활동으로 자라는 3D 정원 / GitHubの活動で育つ3Dの庭",
+   "url": "https://github.com/QSHOVI/nemui-garden",
+   "home": null,
+   "lang": "JavaScript",
+   "color": "#f1e05a",
+   "stars": 0,
+   "days": {
+    "2026-12-25": 1
    }
   },
   {
