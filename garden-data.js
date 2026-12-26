@@ -1,6 +1,6 @@
 globalThis.GARDEN = {
  "user": "QSHOVI",
- "today": "2026-12-26",
+ "today": "2026-12-27",
  "start": "2025-12-21",
  "counts": [
   0,
@@ -372,7 +372,8 @@ globalThis.GARDEN = {
   0,
   40,
   141,
-  73
+  73,
+  9
  ],
  "repos": [
   {
@@ -384,8 +385,21 @@ globalThis.GARDEN = {
    "color": "#e34c26",
    "stars": 0,
    "days": {
+    "2026-12-26": 3,
     "2026-12-25": 1,
     "2026-12-24": 3
+   }
+  },
+  {
+   "name": "nemui-garden",
+   "about": "깃허브 활동으로 자라는 3D 정원 / GitHubの活動で育つ3Dの庭",
+   "url": "https://github.com/QSHOVI/nemui-garden",
+   "home": null,
+   "lang": "JavaScript",
+   "color": "#f1e05a",
+   "stars": 0,
+   "days": {
+    "2026-12-25": 1
    }
   },
   {
@@ -404,18 +418,6 @@ globalThis.GARDEN = {
     "2026-12-04": 3,
     "2026-12-01": 2,
     "2026-11-30": 2
-   }
-  },
-  {
-   "name": "nemui-garden",
-   "about": "깃허브 활동으로 자라는 3D 정원 / GitHubの活動で育つ3Dの庭",
-   "url": "https://github.com/QSHOVI/nemui-garden",
-   "home": null,
-   "lang": "JavaScript",
-   "color": "#f1e05a",
-   "stars": 0,
-   "days": {
-    "2026-12-25": 1
    }
   },
   {
