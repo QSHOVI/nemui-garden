@@ -1,6 +1,6 @@
 globalThis.GARDEN = {
  "user": "QSHOVI",
- "today": "2026-12-29",
+ "today": "2026-12-30",
  "start": "2025-12-28",
  "counts": [
   0,
@@ -369,9 +369,21 @@ globalThis.GARDEN = {
   9,
   23,
   45,
-  14
+  25
  ],
  "repos": [
+  {
+   "name": "nemui-garden",
+   "about": "깃허브 활동으로 자라는 3D 정원 / GitHubの活動で育つ3Dの庭",
+   "url": "https://github.com/QSHOVI/nemui-garden",
+   "home": null,
+   "lang": "JavaScript",
+   "color": "#f1e05a",
+   "stars": 0,
+   "days": {
+    "2026-12-25": 1
+   }
+  },
   {
    "name": "aram-mayhem-augments",
    "about": "증바람(칼바람 아수라장) 증강 도감 / ランダムミッド: メイヘム オーグメント図鑑",
@@ -386,18 +398,6 @@ globalThis.GARDEN = {
     "2026-12-26": 3,
     "2026-12-25": 1,
     "2026-12-24": 3
-   }
-  },
-  {
-   "name": "nemui-garden",
-   "about": "깃허브 활동으로 자라는 3D 정원 / GitHubの活動で育つ3Dの庭",
-   "url": "https://github.com/QSHOVI/nemui-garden",
-   "home": null,
-   "lang": "JavaScript",
-   "color": "#f1e05a",
-   "stars": 0,
-   "days": {
-    "2026-12-25": 1
    }
   },
   {
