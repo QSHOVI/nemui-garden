@@ -1,6 +1,6 @@
 globalThis.GARDEN = {
  "user": "QSHOVI",
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "start": "2025-12-28",
  "counts": [
   0,
@@ -370,7 +370,8 @@ globalThis.GARDEN = {
   23,
   45,
   25,
-  40
+  40,
+  23
  ],
  "repos": [
   {
