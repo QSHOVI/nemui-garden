@@ -1,6 +1,6 @@
 globalThis.GARDEN = {
  "user": "QSHOVI",
- "today": "2027-01-01",
+ "today": "2027-01-02",
  "start": "2025-12-28",
  "counts": [
   0,
@@ -371,9 +371,35 @@ globalThis.GARDEN = {
   45,
   25,
   40,
-  23
+  23,
+  67
  ],
  "repos": [
+  {
+   "name": "QSHOVI",
+   "about": null,
+   "url": "https://github.com/QSHOVI/QSHOVI",
+   "home": null,
+   "lang": null,
+   "color": null,
+   "stars": 0,
+   "days": {
+    "2027-01-01": 1,
+    "2026-12-23": 2
+   }
+  },
+  {
+   "name": "opening-hand",
+   "about": "마스터 듀얼 첫 패 확률 계산기 / マスターデュエル 初手確率計算機",
+   "url": "https://github.com/QSHOVI/opening-hand",
+   "home": "https://qshovi.github.io/opening-hand/",
+   "lang": "JavaScript",
+   "color": "#f1e05a",
+   "stars": 0,
+   "days": {
+    "2027-01-01": 2
+   }
+  },
   {
    "name": "nemui-garden",
    "about": "깃허브 활동으로 자라는 3D 정원 / GitHubの活動で育つ3Dの庭",
@@ -431,18 +457,6 @@ globalThis.GARDEN = {
    "days": {
     "2026-12-24": 1,
     "2026-12-23": 1
-   }
-  },
-  {
-   "name": "QSHOVI",
-   "about": null,
-   "url": "https://github.com/QSHOVI/QSHOVI",
-   "home": null,
-   "lang": null,
-   "color": null,
-   "stars": 0,
-   "days": {
-    "2026-12-23": 2
    }
   },
   {
